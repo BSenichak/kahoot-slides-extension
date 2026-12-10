@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * { box-sizing: border-box; }
+    body { width: 330px; margin: 0; padding: 18px; font: 14px/1.45 Arial, sans-serif; color: #172033; }
+    h2 { margin: 0 0 5px; font-size: 18px; }
+    .muted { color: #687386; font-size: 12px; margin: 0 0 14px; }
+    label { display: block; font-weight: 600; margin: 12px 0 5px; }
+    input, select { width: 100%; padding: 10px; border: 1px solid #ccd3df; border-radius: 8px; font-size: 13px; }
+    button { width: 100%; border: 0; border-radius: 8px; padding: 11px; margin-top: 12px; background: #2563eb; color: white; font-weight: 700; cursor: pointer; }
+    button.secondary { margin-top: 8px; background: #eef2ff; color: #263b80; }
+    #status { margin: 12px 0 0; min-height: 34px; font-size: 12px; color: #475569; white-space: pre-wrap; }
+    .note { margin-top: 12px; padding: 9px; border-radius: 7px; background: #fff7e6; color: #79520b; font-size: 11px; }
+  </style>
+</head>
+<body>
+  <h2>Google Slides → Kahoot</h2>
+  <p class="muted">Генератор тесту на 20 запитань у форматі твого Excel-шаблону.</p>
+
+  <label for="apiKey">OpenAI API key</label>
+  <input id="apiKey" type="password" placeholder="sk-..." autocomplete="off">
+  <button id="saveKey" class="secondary">Зберегти ключ</button>
+
+  <label for="model">Модель</label>
+  <select id="model">
+    <option value="gpt-4o-mini">gpt-4o-mini (рекомендована)</option>
+    <option value="gpt-4.1-mini">gpt-4.1-mini</option>
+  </select>
+
+  <button id="generate">Створити Kahoot (.xlsx)</button>
+  <div id="status">Відкрий презентацію Google Slides і натисни «Створити Kahoot».</div>
+  <div class="note">Ключ зберігається локально у сховищі Chrome. Не вводь ключ на чужих або спільних комп’ютерах.</div>
+  <script src="popup.js"></script>
+</body>
+</html>
