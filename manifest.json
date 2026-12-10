@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Google Slides → Kahoot",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Створює Kahoot на 20 запитань із презентації Google Slides за допомогою OpenAI.",
   "permissions": [
     "activeTab",
